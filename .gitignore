@@ -1,0 +1,15 @@
+# 工作區——state、目錄、staged 全文都是使用者的私人資料，絕不進 repo
+workspace/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Playwright
+.playwright/
+.playwright-cli/
+
+# 編輯器
+.vscode/
+.idea/
