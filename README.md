@@ -40,11 +40,11 @@ PYTHONUTF8=1 py -3.12 scripts/catalog.py                  # 產出可勾選的�
 | 一般網頁 | defuddle → crawl4ai | 穩 |
 | GitHub | API + README | 穩 |
 | X / Twitter | fxtwitter 公開 API | 穩 |
-| Facebook | 匿名 curl + 瀏覽器 headers | ⚠️ 易失效、ToS 灰色 |
-| Instagram | 盡力而為（多半登入牆） | ⚠️ 多半抓不到 |
-| Threads | 匿名 Playwright | ⚠️ 易失效、ToS 灰色 |
+| Facebook | 匿名 curl + 瀏覽器 headers | 成功率視平台政策而定 |
+| Instagram | 盡力而為（多半登入牆） | 多數需登入，成功率較低 |
+| Threads | 匿名 Playwright | 成功率視平台政策而定 |
 
-抓不到的一律降級成「裸連結」留在目錄，不會中斷整批。
+抓不到的一律降級成「裸連結」留在目錄，不會中斷整批。Meta 系（FB / IG / Threads）走匿名抓取，合規與失效風險見 [Notes](#notes)。
 
 ## How it works
 
