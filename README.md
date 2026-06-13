@@ -8,9 +8,12 @@
 ## Quick Start
 
 ```bash
-# 1. 裝依賴（見 Setup）—— 最少只要 Python 3.12 + yt-dlp
-# 2. 把 LINE 聊天室「匯出聊天記錄」成 txt，放手邊
-# 3. 解析 → 去重併入 → 逐來源抓取 → 產目錄
+# 1. 取得 repo
+git clone https://github.com/azuma520/line-link-archiver
+cd line-link-archiver
+# 2. 裝依賴（見 Setup）—— 最少只要 Python 3.12 + yt-dlp
+# 3. 把 LINE 聊天室「匯出聊天記錄」成 txt，放手邊
+# 4. 解析 → 去重併入 → 逐來源抓取 → 產目錄
 PYTHONUTF8=1 py -3.12 scripts/parse.py "[LINE]我的收藏.txt" data.json
 PYTHONUTF8=1 py -3.12 scripts/statelib.py merge data.json --batch-date 2026-06-13
 PYTHONUTF8=1 py -3.12 scripts/runner.py --batch yt        # yt / web / github / x / fb / threads / ig
